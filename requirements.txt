@@ -1,0 +1,5 @@
+opencv-python
+MediaPipe
+PyAutoGUI
+pynput
+NumPy
